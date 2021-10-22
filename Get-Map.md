@@ -8,7 +8,7 @@ socket.getMap(AddMonumentIcons : bool, AddEvents : bool, AddVendingMachines: boo
 
 The `overrideImages` is a dictionary of the monument token to the `PIL.Image`, for example:
 ```py
-from PIL import Image 
+from PIL import Image
 
 images = {
     "outpost" : Image.load("outpostImage.png")
