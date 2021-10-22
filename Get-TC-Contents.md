@@ -6,19 +6,24 @@ This is an implementation of the `getEntityInfo` but it makes it more human-read
 socket.getTCStorageContents(EID : int, combineStacks : bool)
 ```
 
-Returns a dictionary of data:
+Returns a `RustContents` object:
 ```py
-{
-    "protectionTime" : TimeDelta,
-    "hasProtection" : bool,
-    "contents" : list[Storage_Item]
-}
+class RustContents:
+
+    fields:
+        protectionTime
+        hasProtection
+        contents : List[RustItem]
+
 ```
 
-The `Storage_Item` has the following fields:
+The `RustItem` is the following:
 ```py
-- name : str
-- itemId : int
-- quantity : int
-- isBlueprint : bool
+class RustItem:
+
+    fields:
+        name
+        itemId
+        quantity
+        isBlueprint
 ```

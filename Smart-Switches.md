@@ -1,8 +1,8 @@
 # Smart Switches
 
 ```py
-socket.turnOffSmartSwitch(ENTITYID : int)
-socket.turnOnSmartSwitch(ENTITYID : int)
+await socket.turnOffSmartSwitch(ENTITYID : int)
+await socket.turnOnSmartSwitch(ENTITYID : int)
 ```
 
-Pass the entity ID of the smart switch to toggle it on/off
+Pass the entity ID of the smart switch to toggle it on/off. These return `RustSuccess` objects if the switch was successfully toggled

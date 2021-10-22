@@ -1,16 +1,17 @@
 # Getting server info
 
-Calling `socket.getInfo()` returns a dictionary of info:
+Calling `socket.getInfo()` returns a `RustInfo` object:
 
-```
-{
-	'url': Server URL - String, 
-	'name': Server Name - String, 
-	'map': Map Type - String, 
-	'size': Map Size - Integer, 
-	'currentPlayers': CurrentPlayers - Integer, 
-	'maxPlayers': MaxPlayers - Integer, 
-	'queuedPlayers': QueuedPlayers - Integer, 
-	'seed': Map Seed - Integer
-}
+```py
+class RustInfo:
+
+	fields:
+		url
+		name
+		map
+		size
+		players
+		max_players
+		queued_players
+		seed
 ```

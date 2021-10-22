@@ -9,14 +9,18 @@
 
 ## Basic Usage:
 ```py
+import asyncio
 from rustplus import RustSocket
 
-socket = RustSocket("IP", "PORT", STEAMID, PLAYERTOKEN)
-socket.connect()
+async def main():
+    socket = RustSocket("IP", "PORT", STEAMID, PLAYERTOKEN)
+    await socket.connect()
 
-print(socket.getTime())
+    print(await socket.getTime())
 
-socket.disconnect()
+    await socket.disconnect()
+
+asyncio.new_event_loop().run_until_complete(main())
 ```
 
 Please check out the other Wiki pages for information on all the functions

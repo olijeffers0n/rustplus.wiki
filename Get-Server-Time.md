@@ -1,11 +1,12 @@
 # Getting server time
 
-Calling `socket.getTime()` returns a dictionary of data:
+Calling `socket.getTime()` returns a `RustTime` object:
 ```py
-{
-    "DAYLENGTHMINUTES" : DAY LENGTH
-    "SUNRISE" : SUNRISE TIME
-    "SUNSET" : SUNSET TIME
-    "TIME" : CURRENT TIME
-}
+class RustTime:
+
+    fields:
+        day_length
+        sunrise
+        sunset
+        time
 ```
