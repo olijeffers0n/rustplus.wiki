@@ -1,5 +1,7 @@
 # Command Usage
 
+Commands can be triggered by the in-game team chat
+
 To use commands, you should add a few things to your import:
 
 ```py
