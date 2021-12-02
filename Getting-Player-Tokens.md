@@ -24,6 +24,6 @@ python rust_cli.py listen
 
 You can then use these details in the Python Wrapper here:
 
-    ```py
-    rust_socket = RustSocket("IPADDRESS",  "PORT", 64BITSTEAMID, PLAYERTOKEN)
-    ```
+```py
+rust_socket = RustSocket("IPADDRESS",  "PORT", 64BITSTEAMID, PLAYERTOKEN)
+```
