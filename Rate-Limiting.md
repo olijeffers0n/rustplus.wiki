@@ -18,3 +18,5 @@ promoteToTeamLeader = 1
 getTCStorage = 1
 getCurrentEvents = 1
 ```
+
+RustPlus.py Now handles ratelimiting automatically. It can either raise exceptions when you are going to exceed the limit or it can wait and send it later when you have enough tokens. Change this in the `RustSocket` constructor `raise_ratelimit_exception`. This defaults to `True`, so set it to false if you want the socket to wait
