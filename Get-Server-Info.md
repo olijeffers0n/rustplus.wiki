@@ -1,6 +1,6 @@
 # Getting server info
 
-Calling `socket.getInfo()` returns a `RustInfo` object:
+Calling `socket.get_info()` returns a `RustInfo` object:
 
 ```py
 class RustInfo:

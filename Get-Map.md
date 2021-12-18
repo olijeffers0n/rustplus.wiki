@@ -1,9 +1,9 @@
 # Getting the map
 
-Calling `socket.getMap()` returns a PIL image of the map, but you can customise what you want the map formatted to:
+Calling `socket.get_map()` returns a PIL image of the map, but you can customise what you want the map formatted to:
 
 ```py
-socket.getMap(AddMonumentIcons : bool, AddEvents : bool, AddVendingMachines: bool, overrideImages = {})
+socket.get_map(add_icons : bool, add_events : bool, add_vending_machines: bool, overrideImages = {})
 ```
 
 The `overrideImages` is a dictionary of the monument token to the `PIL.Image`, for example:
@@ -13,7 +13,7 @@ from PIL import Image
 images = {
     "outpost" : Image.load("outpostImage.png")
 }
-await socket.getMap(overrideImages = images)
+await socket.get_map(override_images = images)
 ```
 The possible codes are as follows:
 ```

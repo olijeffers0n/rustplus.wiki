@@ -1,6 +1,6 @@
 # Getting server time
 
-Calling `socket.getTime()` returns a `RustTime` object:
+Calling `socket.get_time()` returns a `RustTime` object:
 ```py
 class RustTime:
 

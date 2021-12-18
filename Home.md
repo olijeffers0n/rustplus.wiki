@@ -16,7 +16,7 @@ async def main():
     socket = RustSocket("IP", "PORT", STEAMID, PLAYERTOKEN)
     await socket.connect()
 
-    print(await socket.getTime())
+    print(f"It is {(await socket.get_time()).time})
 
     await socket.disconnect()
 

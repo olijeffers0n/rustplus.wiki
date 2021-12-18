@@ -2,7 +2,7 @@
 
 Getting the map markers returns all of the map markers that you would see on the map while you were in-game:
 
-The return of `socket.getMarkers()` is a `List[RustMarker]`:
+The return of `socket.get_markers()` is a `List[RustMarker]`:
 ```py
 class RustMarker:
 

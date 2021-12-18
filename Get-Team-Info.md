@@ -1,6 +1,6 @@
 # Getting Team Info
 
-Calling `getTeamInfo()` returns a `RustTeamInfo` object:
+Calling `get_team_info()` returns a `RustTeamInfo` object:
 ```py
 class RustTeamInfo:
 

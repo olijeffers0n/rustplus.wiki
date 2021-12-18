@@ -1,6 +1,6 @@
 # Getting Team Chat
 
-Calling `getTeamChat()` returns a list of `RustChatMessage` objects which have the fields:
+Calling `get_team_chat()` returns a list of `RustChatMessage` objects which have the fields:
 
 ```py
 class RustChatMessage:

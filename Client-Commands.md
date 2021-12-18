@@ -19,7 +19,7 @@ To add a command, simply follow this format:
 ```py
 @socket.command
 async def hi(command : Command): 
-    await socket.sendTeamMessage(f"Hi, {command.sender_name}")
+    await socket.send_team_message(f"Hi, {command.sender_name}")
 ```
 We are using the declarator `@socket.command` because we assigned our `RustSocket` to socket, but you can rename this as you wish. The provided `Command` argument has the following fields:
 ```

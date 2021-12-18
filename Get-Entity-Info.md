@@ -1,9 +1,9 @@
 # Getting Entity Info
 
-Calling `getEntityInfo` returns an `RustEntityInfo` object with a lot of data on the Entity.
+Calling `get_entity_info` returns an `RustEntityInfo` object with a lot of data on the Entity.
 
 ```py
-info = await socket.getEntityInfo(EntityID)
+info = await socket.get_entity_info(EntityID)
 
 # Getting the Entity Type
 print(info.type)
