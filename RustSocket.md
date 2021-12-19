@@ -16,6 +16,6 @@ This will open the websocket connection and allow you to send requests.
 
 Once you are done call:
 ```py
-await socket.disconnect()
+await socket.close_connection()
 ```
 in order to properly close the websocket connection

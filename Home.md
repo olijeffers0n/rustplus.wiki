@@ -16,11 +16,11 @@ async def main():
     socket = RustSocket("IP", "PORT", STEAMID, PLAYERTOKEN)
     await socket.connect()
 
-    print(f"It is {(await socket.get_time()).time})
+    print(f"It is {(await socket.get_time()).time}")
 
     await socket.disconnect()
 
-asyncio.new_event_loop().run_until_complete(main())
+asyncio.new_event_loop().close_connection(main())
 ```
 
 Please check out the other Wiki pages for information on all the functions
