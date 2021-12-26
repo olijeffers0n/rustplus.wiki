@@ -7,9 +7,9 @@ To use commands, you should add a few things to your import:
 ```py
 from rustplus import RustSocket, CommandOptions, Command
 ```
-Then, you must change the way that you call the `RustSocket` constructor, providing the optional `command_options` argument:
+Then, you must change the way that you call the `RustSocket` constructor, providing the optional `command_options` argument (see below for `overruling_commands`):
 ```py
-options = CommandOptions(prefix="!") # Use whatever prefix you want here
+options = CommandOptions(prefix="!", overruling_commands = ["time"]) # Use whatever prefix you want here
 
 socket = RustSocket("IP", "PORT", STEAMID, PLAYERTOKEN, command_options=options)
 ```
@@ -21,7 +21,8 @@ To add a command, simply follow this format:
 async def hi(command : Command): 
     await socket.send_team_message(f"Hi, {command.sender_name}")
 ```
-We are using the declarator `@socket.command` because we assigned our `RustSocket` to socket, but you can rename this as you wish. The provided `Command` argument has the following fields:
+
+We are using the decorator `@socket.command` because we assigned our `RustSocket` to socket, but you can rename this as you wish. The provided `Command` argument has the following fields:
 ```
 sender_name
 sender_steamid
@@ -30,8 +31,11 @@ command
 args
 ```
 
+## `overruling_commands`
+Overruling commands are those which will not need a prefix. So in that example, the message `time` without the prefix `!` will call the `time` command anyways
 
-### RustSocket#hang()
+
+## RustSocket#hang()
 
 If using commands in a script you will notice that the script will just finish running and not wait for commands to be run. This is the usecase for:
 ```py
