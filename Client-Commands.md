@@ -37,7 +37,7 @@ Overruling commands are those which will not need a prefix. So in that example, 
 
 ## RustSocket#hang()
 
-If using commands in a script you will notice that the script will just finish running and not wait for commands to be run. This is the usecase for:
+If using commands or events in a script you will notice that the script will just finish running and not wait for commands to be run. This is the usecase for:
 ```py
 await socket.hang()
 ```
