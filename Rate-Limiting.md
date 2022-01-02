@@ -5,18 +5,20 @@ You get: 50 tokens max per IP address with 15 replenished per second 25 tokens m
 
 And these are the costs:
 ```
-getMap = 5 or 6 (depending on what you add to the map)
-getTime = 1
-getInfo = 1
-getMarkers = 1
-sendTeamChat = 2
-getCameraFrame = 2
-getTeamInfo = 1
-turnOn/OffSwitch = 1
-getEntityInfo = 1
-promoteToTeamLeader = 1
-getTCStorage = 1
-getCurrentEvents = 1
+get_map = 5 or 6 (depending on what you add to the map)
+get_time = 1
+get_info = 1
+get_markers = 1
+send_team_chat = 2
+get_team_info = 1
+turn_on_switch = 1
+turn_off_switch = 1
+get_entitiy_info = 1
+promote_to_team_leader = 1
+get_tc_storage_contents = 1
+get_current_events = 1
+
+Registering Entity Events = 1
 ```
 
-RustPlus.py Now handles ratelimiting automatically. It can either raise exceptions when you are going to exceed the limit or it can wait and send it later when you have enough tokens. Change this in the `RustSocket` constructor `raise_ratelimit_exception`. This defaults to `True`, so set it to false if you want the socket to wait
+RustPlus.py Now handles ratelimiting automatically. It can either raise exceptions when you are going to exceed the limit or it can wait and send it later when you have enough tokens. Change this in the `RustSocket` constructor `raise_ratelimit_exception`. This defaults to `True`, so set it to false if you want the socket to wait until you can afford the operations
