@@ -11,7 +11,7 @@ The `overrideImages` is a dictionary of the monument token to the `PIL.Image`, f
 from PIL import Image
 
 images = {
-    "outpost" : Image.load("outpostImage.png")
+    "outpost" : Image.open("outpostImage.png")
 }
 await socket.get_map(override_images = images)
 ```
@@ -40,7 +40,22 @@ sewer_display_name
 oil_rig_small
 large_oil_rig
 underwater_lab
+abandoned_cabins
+harbor_display_name
+harbor_2_display_name
+AbandonedMilitaryBase
+stables_a
+mining_quarry_hqm_display_name
 ```
+I might have missed some so if you run:
+```py
+for monument in (await rust_socket.get_raw_map_data()).monuments:
+    print(monument.token)
+```
+You will get all present monuments on the current map
+
 (If you do not use a valid code nothing will happen)
 
-You can then call `.show()` or `.save("name.png")` to show or save it respectively
+### Saving
+
+It returns a PIL Image, you can then call `.show()` or `.save("name.png")` to show or save it respectively
