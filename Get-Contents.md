@@ -11,8 +11,8 @@ Returns a `RustContents` object:
 class RustContents:
 
     fields:
-        protectionTime
-        hasProtection
+        protection_time
+        has_protection
         contents : List[RustItem]
 
 ```
@@ -23,7 +23,6 @@ class RustItem:
 
     fields:
         name
-        itemId
+        item_id
         quantity
-        isBlueprint
-```
+        is_blueprint

@@ -20,7 +20,7 @@ async def main():
 
     await socket.disconnect()
 
-asyncio.new_event_loop().run_until_complete(main())
+asyncio.run(main())
 ```
 
 Please check out the other Wiki pages for information on all the functions

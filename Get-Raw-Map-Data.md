@@ -8,7 +8,7 @@ class RustMap:
 	fields:
 		width
 		height
-		jpgImage
+		jpg_image
 		margin
 		monuments : List[RustMonument]
 		background

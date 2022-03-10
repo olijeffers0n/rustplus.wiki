@@ -22,14 +22,13 @@ class RustEntityInfo:
         value
         items : RustEntityInfoItem
         capacity
-        hasProtection
-        protectionExpiry
+        has_protection
+        protection_expiry
 
 class RustEntityInfoItem:
 
     fields:
-        itemId
+        item_id
         quantity
-        itemIsBlueprint
-
+        item_is_blueprint
 

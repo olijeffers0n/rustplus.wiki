@@ -10,7 +10,7 @@ async def alarm(event : EntityEvent):
 
 @rust_socket.team_event
 async def team(event : TeamEvent):
-  print(f"The team leader's steamId is: {event.teamInfo.leaderSteamId}")
+  print(f"The team leader's steamId is: {event.team_info.leader_steam_id}")
 
 @rust_socket.chat_event
 async def chat(event : ChatEvent):
@@ -24,18 +24,18 @@ The usage is very simple, but make sure you use a correct `ENTITYID` to register
 An `EntityEvent` has the following data:
 ```
   type : int
-  entityId : int 
+  entity_id : int 
   value : bool
   capacity : int
-  hasProtection : bool
-  protectionExpiry : int
+  has_protection : bool
+  protection_expiry : int
   items : List[Item]
 ```
 
 A `TeamEvent`:
 ```
-  playerId : int
-  teamInfo : RustTeamInfo
+  player_id : int
+  team_info : RustTeamInfo
 ```
 
 And a `ChatEvent`:

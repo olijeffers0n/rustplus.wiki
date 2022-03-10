@@ -5,22 +5,22 @@ Calling `get_team_info()` returns a `RustTeamInfo` object:
 class RustTeamInfo:
 
     fields:
-        leaderSteamId
+        leader_steam_id
         members : List[RustTeamMember]
-        mapNotes : List[RustTeamNote]
-        leaderMapNotes : List[RustTeamNote]
+        map_notes : List[RustTeamNote]
+        leader_map_notes : List[RustTeamNote]
 
 class RustTeamMember:
 
     fields:
-        steamId
+        steam_id
         name
         x
         y
-        isOnline
-        spawnTime
-        isAlive
-        deathTime
+        is_online
+        spawn_time
+        is_alive
+        death_time
 
 class RustTeamNote:
 

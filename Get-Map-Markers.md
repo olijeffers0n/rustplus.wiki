@@ -11,14 +11,14 @@ class RustMarker:
         type
         x
         y
-        steamId
+        steam_id
         rotation
         radius
         colour1 : RustColour
         colour2 : RustColour
         alpha
         name
-        sellOrders : List[RustSellOrder]
+        sell_orders : List[RustSellOrder]
 
 class RustColour:
 
@@ -31,12 +31,12 @@ class RustColour:
 class RustSellOrder:
 
 	fields:
-		itemId
+		ite_id
 		quantity
-		currencyId
-		costPerItem
-		itemIsBlueprint
-		currencyIsBlueprint
+		currency_id
+		cost_per_item
+		item_is_blueprint
+		currency_is_blueprint
 }
 ```
 

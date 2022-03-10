@@ -6,7 +6,7 @@ Calling `get_team_chat()` returns a list of `RustChatMessage` objects which have
 class RustChatMessage:
 
     fields:
-        steamId
+        steam_id
         name
         message
         colour
