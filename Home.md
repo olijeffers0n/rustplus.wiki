@@ -1,30 +1,10 @@
-# Welcome to the Rustplus.py Wiki Pages
-
-## Rustplus.py is a library for interfacing with the Rust+ API in python. This is an unnoficial wrapper that allows you to access many of the in-app features programmatically in python. 
-
-## Some uses are:
-    - Discord.py bots
-    - Automation
-    - Time / Map Checking
-
-## Basic Usage:
-```py
-import asyncio
-from rustplus import RustSocket
-
-async def main():
-    socket = RustSocket("IP", "PORT", STEAMID, PLAYERTOKEN)
-    await socket.connect()
-
-    print(f"It is {(await socket.get_time()).time}")
-
-    await socket.disconnect()
-
-asyncio.run(main())
-```
-
-Please check out the other Wiki pages for information on all the functions
+# The wiki has moved to [here](https://rplus.ollieee.xyz/)
 
 
 ## Support:
-For support we have a [discord server](https://discord.gg/nQqJe8qvP8) or open an issue! 
+For support we have a discord server:
+<div align="center">
+    <a href = "https://discord.gg/nQqJe8qvP8">
+        <img src="https://discordapp.com/api/guilds/872406750639321088/widget.png?style=banner2" alt="Discord">
+    </a>
+</div>
